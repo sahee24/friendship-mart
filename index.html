@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Dresses | Online Boutique</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">FRIENDship <span> Mart</span></div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li class="cart-icon">
+                            <a href="#">Cart <span class="cart-count">0</span></a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>All The Clothes you Need Are Availeble Here</h1>
+            <p>Elegant styles for every occasion. Shop our latest collection of beautiful dresses.</p>
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="container">
+        <h2 class="section-title">Cheap Price One Of The Best Collections</h2>
+        <div class="products">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/sht4.jpg"
+                        alt="Smart Dress">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Officeal Shirt</h3>
+                    <p class="product-price">Rs.1499.00/=</p>
+                </p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/sht1.jpg"
+                        alt="Summer Dress">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Outing Dress</h3>
+                    <p class="product-price">Rs.4899.00/=</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/sht2.jpg"
+                        alt="Cocktail Dress">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">New Model T-shirt</h3>
+                    <p class="product-price">Rs.999.00/=</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/sht3.jpg"
+                        alt="Maxi Dress">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Summer Dress</h3>
+                    <p class="product-price">Rs.2899.00/=</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Elegant Dresses offers a curated collection of beautiful dresses for every occasion. We believe
+                        every woman deserves to feel confident and beautiful in what she wears.</p>
+                    <div class="social-links">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                        <a href="#">PT</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#">Home</a>
+                    <a href="#">Shop</a>
+                    <a href="#">New Arrivals</a>
+                    <a href="#">Collections</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><strong>Phone:</strong> +94759598139</p>
+                    <p><strong>Address:</strong> Trincomalee, Kinniya Main Street</p>
+                    <p><strong>Email:</strong> info@elegantdresses.com</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest updates and exclusive offers.</p>
+                    <form>
+                        <input type="email" placeholder="Your Email"
+                            style="padding: 10px; width: 100%; margin-bottom: 10px; border-radius: 5px; border: none;">
+                        <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2023 Elegant Dresses. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple cart functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const addToCartButtons = document.querySelectorAll('.add-to-cart');
+            const cartCount = document.querySelector('.cart-count');
+            let count = 0;
+
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    count++;
+                    cartCount.textContent = count;
+
+                    // Add animation effect
+                    this.textContent = 'Added!';
+                    this.style.backgroundColor = '#4CAF50';
+
+                    setTimeout(() => {
+                        this.textContent = 'Add to Cart';
+                        this.style.backgroundColor = '#f8c8dc';
+                    }, 1000);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
